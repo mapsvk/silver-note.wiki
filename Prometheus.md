@@ -5,9 +5,10 @@ Prometheus работает в режиме pull
  - запуск исполняемого файла
  - docker container
 
-##запуск исполняемого файла
+## запуск исполняемого файла
 
 1. Скачать архив с офф. сайта https://prometheus.io/download/
 ```
 wget https://github.com/prometheus/prometheus/releases/download/v3.6.0/prometheus-3.6.0.linux-amd64.tar.gz
 ```
+2. Извлеч архив
