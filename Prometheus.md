@@ -12,3 +12,6 @@ Prometheus работает в режиме pull
 wget https://github.com/prometheus/prometheus/releases/download/v3.6.0/prometheus-3.6.0.linux-amd64.tar.gz
 ```
 2. Извлеч архив
+```
+tar xvfz prometheus-3.6.0.linux-amd64.tar.gz
+```
