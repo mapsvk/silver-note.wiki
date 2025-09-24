@@ -2,7 +2,7 @@
 Prometheus работает в режиме pull
 
 Развернуть сервер можно несколькими способами (известных мне)
- - запуск исполняемого файла
+ - [запуск исполняемого файла](https://github.com/mapsvk/silver-note/wiki/Prometheus#%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D0%BD%D1%8F%D0%B5%D0%BC%D0%BE%D0%B3%D0%BE-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0)
  - docker container
 
 ## запуск исполняемого файла
