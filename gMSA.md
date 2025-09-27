@@ -18,10 +18,11 @@
   ```
   Test-ADServiceAccount name_services
   ```
-
+---
 Использовние:
 domain-name.local\name_services$
 
 Знак доллара в конце обязателен
 УЗ можно найти через поиск
 Без пароля
+---
